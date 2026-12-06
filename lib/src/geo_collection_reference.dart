@@ -11,9 +11,8 @@ class GeoCollectionReference<T> {
   /// Instantiates [GeoCollectionReference].
   GeoCollectionReference(
     final CollectionReference<T> collectionReference, {
-    @visibleForTesting final String rangeQueryEndAtCharacter = '{',
-  })  : _collectionReference = collectionReference,
-        _rangeQueryEndAtCharacter = rangeQueryEndAtCharacter;
+    @visibleForTesting this._rangeQueryEndAtCharacter = '{',
+  }) : _collectionReference = collectionReference;
 
   /// [CollectionReference] of target collection.
   final CollectionReference<T> _collectionReference;

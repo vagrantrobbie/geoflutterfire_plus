@@ -1,3 +1,7 @@
+## 0.0.35
+
+* Upgrade `cloud_firestore` dependency to `^7.2.0`.
+
 ## 0.0.34
 
 * Fix `geoQuery` to apply `geohash` `orderBy` before `queryBuilder` (thanks to [@radvansky-tomas](https://github.com/radvansky-tomas)).
